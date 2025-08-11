@@ -16,7 +16,9 @@ java {
 repositories {
 	mavenCentral()
 }
-
+subprojects{
+	apply(file("$rootProject.projectDir/gradle/heroku/stage.gradle"))
+}
 dependencies {
 	//implementation("org.springframework.boot:spring-boot-starter-data-jpa")
 	implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
